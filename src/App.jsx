@@ -1,6 +1,6 @@
 import Category from "./Component/Category"
 import Course from "./Component/Course"
-import Header from "./Component/header"
+import Header from "./Component/Header"
 import Landing from "./Component/Landing"
 
 const App = () => {
