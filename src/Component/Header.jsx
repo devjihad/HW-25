@@ -6,7 +6,7 @@ import Flex from './layout/Flex'
 
 const Header = () => {
   return (
-    <header className=' text-white'>
+    <header className=' text-white bg-Primary'>
       <nav>
         <Container>
           <Flex className= "justify-between items-center py-5 ">
